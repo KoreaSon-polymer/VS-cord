@@ -2084,514 +2084,514 @@
   "source_health": {
     "AJOU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "ALIO": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "CATHOLIC": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "CAU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "CBNU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "CHANGWON": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "CHOSUN": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "CNU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "DANKOOK": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "DEU": {
       "last_success": "2026-10-22T23:27:40.523614+09:00",
-      "consecutive_failures": 116
+      "consecutive_failures": 117
     },
     "DGIST": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "DGIST-faculty": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "DONGA": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "DONGGUK": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "ETRI": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "EWHA": {
       "last_success": "2026-09-21T13:38:11.841232+09:00",
-      "consecutive_failures": 179
+      "consecutive_failures": 180
     },
     "GACHON": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "GIST": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "GNU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "HALLYM": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "HANBAT": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "HANYANG": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "HIBRAIN": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "HONGIK": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "HOSEO": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "IBS": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "INHA": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "INU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "JBNU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "JEJU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "JJ": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "JNU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "JOB-ALIO": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "KAERI": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KAIST": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KANC": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KANGWON": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KBSI": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KCUE-1": {
       "last_success": "2026-12-09T06:18:00.050187+09:00",
-      "consecutive_failures": 24
+      "consecutive_failures": 25
     },
     "KCUE-10": {
       "last_success": "2026-12-09T06:18:00.050187+09:00",
-      "consecutive_failures": 24
+      "consecutive_failures": 25
     },
     "KCUE-2": {
       "last_success": "2026-12-14T09:38:21.710324+09:00",
-      "consecutive_failures": 14
+      "consecutive_failures": 15
     },
     "KCUE-3": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "KCUE-4": {
       "last_success": "2026-11-17T04:22:04.482340+09:00",
-      "consecutive_failures": 66
+      "consecutive_failures": 67
     },
     "KCUE-5": {
       "last_success": "2026-11-25T05:05:50.828726+09:00",
-      "consecutive_failures": 50
+      "consecutive_failures": 51
     },
     "KCUE-6": {
       "last_success": "2026-12-02T00:43:10.192547+09:00",
-      "consecutive_failures": 37
+      "consecutive_failures": 38
     },
     "KCUE-7": {
       "last_success": "2026-12-09T06:18:00.050187+09:00",
-      "consecutive_failures": 24
+      "consecutive_failures": 25
     },
     "KCUE-8": {
       "last_success": "2026-12-14T22:45:09.698457+09:00",
-      "consecutive_failures": 13
+      "consecutive_failures": 14
     },
     "KCUE-9": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "KENTECH": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KERI": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KERI-recruit": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KETI": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KFRI": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KHU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KICET": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KICT": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KIER": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KIGAM": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "KIMM": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KIMM-home": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KIMS": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "KIST": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "KISTI": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KITECH": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KMU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KNU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KONGJU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KONKUK": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KOOKMIN": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KOREA": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KOREATECH": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KRIBB": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "KRICT": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KRISS": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KS": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KUMOH": {
       "last_success": "2026-11-17T04:22:04.482340+09:00",
-      "consecutive_failures": 66
+      "consecutive_failures": 67
     },
     "KUNSAN": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "KWANGWOON": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "MOKPO": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "MYONGJI": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "NNFC": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "NST-1": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "NST-2": {
       "last_success": "2026-12-16T13:15:16.704793+09:00",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     "NST-3": {
       "last_success": "2026-12-10T09:01:47.712244+09:00",
-      "consecutive_failures": 22
+      "consecutive_failures": 23
     },
     "NST-4": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "NST-5": {
       "last_success": "2026-11-25T17:09:39.933664+09:00",
-      "consecutive_failures": 49
+      "consecutive_failures": 50
     },
     "NST-6": {
       "last_success": "2026-12-04T09:56:44.196409+09:00",
-      "consecutive_failures": 33
+      "consecutive_failures": 34
     },
     "NST-directory-etri": {
       "last_success": null,
-      "consecutive_failures": 185
+      "consecutive_failures": 186
     },
     "NST-directory-gtck": {
       "last_success": null,
-      "consecutive_failures": 185
+      "consecutive_failures": 186
     },
     "NST-directory-kfe": {
       "last_success": null,
-      "consecutive_failures": 185
+      "consecutive_failures": 186
     },
     "NST-directory-kiom": {
       "last_success": null,
-      "consecutive_failures": 185
+      "consecutive_failures": 186
     },
     "NST-directory-kitox": {
       "last_success": null,
-      "consecutive_failures": 185
+      "consecutive_failures": 186
     },
     "NST-directory-krri": {
       "last_success": null,
-      "consecutive_failures": 185
+      "consecutive_failures": 186
     },
     "NST-directory-wikim": {
       "last_success": null,
-      "consecutive_failures": 185
+      "consecutive_failures": 186
     },
     "NST-registry": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "PKNU": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "POSTECH": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "PUSAN": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "SCH": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "SCNU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "SEJONG": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "SEOULTECH": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "SKKU": {
       "last_success": "2026-12-07T02:47:58.100466+09:00",
-      "consecutive_failures": 28
+      "consecutive_failures": 29
     },
     "SNU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "SOGANG": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "SOOKMYUNG": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "SSU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "SUNMOON": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "TUKOREA": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "ULSAN": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "UNIST": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "UOS": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "UT": {
       "last_success": "2026-11-16T15:05:50.066653+09:00",
-      "consecutive_failures": 67
+      "consecutive_failures": 68
     },
     "WKU": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "YONSEI": {
-      "last_success": "2026-12-18T14:03:14.780685+09:00",
-      "consecutive_failures": 5
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
+      "consecutive_failures": 0
     },
     "YONSEI-faculty": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "YU": {
       "last_success": "2026-12-16T13:15:16.704793+09:00",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     "NRF 신규사업공모": {
       "last_success": "2026-11-30T16:48:51.979878+09:00",
-      "consecutive_failures": 39
+      "consecutive_failures": 40
     },
     "NRF 사업일반공지": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "IRIS 범부처 사업공고": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "MSIT 사업공고": {
       "last_success": "2026-12-10T23:14:12.666329+09:00",
-      "consecutive_failures": 21
+      "consecutive_failures": 22
     },
     "MOE 교육부 공고": {
       "last_success": null,
-      "consecutive_failures": 192
+      "consecutive_failures": 193
     },
     "JOB-ALIO-regular-1": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "JOB-ALIO-regular-2": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "JOB-ALIO-regular-3": {
       "last_success": "2026-12-04T09:56:44.196409+09:00",
-      "consecutive_failures": 33
+      "consecutive_failures": 34
     },
     "JOB-ALIO-regular-4": {
       "last_success": "2026-12-17T04:26:02.078708+09:00",
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "JOB-ALIO-regular-5": {
       "last_success": "2026-12-20T00:00:03.979001+09:00",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     "KCUE-national-registry": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "KCUE-registry-008832596319": {
@@ -2740,14 +2740,14 @@
     },
     "NRC-1": {
       "last_success": "2026-12-03T06:21:06.983457+09:00",
-      "consecutive_failures": 35
+      "consecutive_failures": 36
     },
     "NRC-2": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "NRC-3": {
-      "last_success": "2026-12-21T00:10:06.453169+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "KCUE-registry-035fab97237d": {
@@ -3472,151 +3472,151 @@
     },
     "KCUE-registry-0553483a5e52": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-0597854fef84": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-0e7dc896693c": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-23a1457a4116": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-24370d941d6a": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-250f67164a51": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-386fe3949547": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-3b296af8276a": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-44fed8e439e8": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-48f1b00b12d0": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-4c52299a7960": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-560e2bd272c4": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-59772331fcfc": {
-      "last_success": "2026-12-17T04:26:02.078708+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "KCUE-registry-5f6a72395d30": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-62e95170363b": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-726bda4914b2": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-794476478270": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-7a88c276c9f8": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-9065242b5926": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-92830b56db4b": {
-      "last_success": "2026-12-17T04:26:02.078708+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "KCUE-registry-92b8f84bf8b8": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-a0b4da89cccb": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-a3364993ac91": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-a5430f914f96": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-b9c137249dd1": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-c08e4b9a9a57": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-c52bb005ddd0": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-c55a77eef540": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-ccd0bb4a3cf3": {
-      "last_success": "2026-12-17T04:26:02.078708+09:00",
+      "last_success": "2026-12-21T14:10:41.195032+09:00",
       "consecutive_failures": 0
     },
     "KCUE-registry-ccefac922397": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-e0a343ae0065": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-f1315d9c83eb": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-f87ef730bf53": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-fbe8e9aca821": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-fe422a25a842": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-fe93b1981517": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-ffa5252a7840": {
       "last_success": null,
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     "KCUE-registry-04503694ba94": {
       "last_success": null,
@@ -3911,5 +3911,79 @@
       "consecutive_failures": 8
     }
   },
-  "pending": {}
+  "pending": {
+    "b5d0cfcb9f85a15c52e169d0": {
+      "op": {
+        "kind": "funding",
+        "key": "b5d0cfcb9f85a15c52e169d0",
+        "fingerprint": "345f98f226abad86297eb0093b64a4b0fb7d1a54741df454ac5c0eaef8173437",
+        "title": "2027년 초고집적 반도체용 vdW 소재 및 공정기술개발사업 신규과제 과제제안요구서(RFP)(안) 사전공고 안내",
+        "institution": "NRF",
+        "url": "https://www.nrf.re.kr/biz/notice/view?ac=view&bizNo=648&bizNotGubn=notice&menuNo=364&postNo=288514",
+        "deadline": "2026-12-22",
+        "priority": "협력·향후 임용 참고",
+        "category": "기관·공동연구형 (국내 PI·주관기관 조건 확인)",
+        "fields": [
+          "반도체"
+        ],
+        "eligibility": "자격 정보 미확인",
+        "host": "주관기관·국내 소속 조건 미확인",
+        "amount": "지원 규모·기간 미확인",
+        "deadline_evidence": "접수 기간 : 2026.12.17.(목)~2026.12.22",
+        "action": "국외 체류·국내 소속·박사학위 경과연수·기수혜 제한을 공고문에서 대조",
+        "errors": []
+      },
+      "seen_at": "2026-12-21"
+    },
+    "ee7d53d9f891762d4f80dfbc": {
+      "op": {
+        "kind": "funding",
+        "key": "ee7d53d9f891762d4f80dfbc",
+        "fingerprint": "de6c905031a008a2afa42d99a7c0b1f4e464886658206fbd4bd0526ebef8653e",
+        "title": "2027년 차세대광기반연산반도체핵심기술개발사업 신규과제 RFP(안) 사전공고 안내",
+        "institution": "NRF",
+        "url": "https://www.nrf.re.kr/biz/notice/view?ac=view&bizNo=724&bizNotGubn=notice&menuNo=364&postNo=288513",
+        "deadline": "2026-12-22",
+        "priority": "협력·향후 임용 참고",
+        "category": "기관·공동연구형 (국내 PI·주관기관 조건 확인)",
+        "fields": [
+          "반도체"
+        ],
+        "eligibility": "자격 정보 미확인",
+        "host": "주관기관·국내 소속 조건 미확인",
+        "amount": "지원 규모·기간 미확인",
+        "deadline_evidence": "접수 기간 : 2026.12.17.(목)~2026.12.22",
+        "action": "국외 체류·국내 소속·박사학위 경과연수·기수혜 제한을 공고문에서 대조",
+        "errors": []
+      },
+      "seen_at": "2026-12-21"
+    },
+    "ad80e1f8357838a22a9c371b": {
+      "op": {
+        "kind": "funding",
+        "key": "ad80e1f8357838a22a9c371b",
+        "fingerprint": "db990fad14fa54596f43be6d47213982b691a48de6d9f06be27578e1df2bc8cd",
+        "title": "2027년 한-스페인 에너지국제공동연구사업신규지원대상 연구개발과제 공고",
+        "institution": "IRIS",
+        "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024937",
+        "deadline": "2027-02-02",
+        "priority": "협력·향후 임용 참고",
+        "category": "기관·공동연구형 (국내 PI·주관기관 조건 확인)",
+        "fields": [
+          "국제공동연구"
+        ],
+        "eligibility": "지원 대상과제 공고문.hwpx (129.3KB) (스페인 영문공고문) Call KETEP-CDTI_vF.doc (304.5KB) 1. 제출서류 및 참고.zip (46556.1KB) 2. 재무제표 제출처-원클릭서비스 매뉴얼.pdf (11289KB) 3. IRIS 시스템 제출 서류 첨부 가이드.pdf (118.4KB) 목록 링크공유 닫기 https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024937&an",
+        "host": "주관기관·국내 소속 조건 미확인",
+        "amount": "지원 규모·기간 미확인",
+        "deadline_evidence": "접수기간 2026-12-03 ~ 2027-02-02",
+        "action": "국외 체류·국내 소속·박사학위 경과연수·기수혜 제한을 공고문에서 대조",
+        "errors": [
+          "attachment: ConnectTimeout",
+          "attachment: ConnectTimeout",
+          "attachment: ConnectTimeout"
+        ]
+      },
+      "seen_at": "2026-12-21"
+    }
+  }
 }
